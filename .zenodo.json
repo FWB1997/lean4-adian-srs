@@ -1,0 +1,22 @@
+{
+  "title": "Adian Prefix-Parser SRS Non-Termination & Block-Transducer Duality (Pure Lean 4.36.0)",
+  "description": "Pure Lean 4.36.0 (zero Mathlib, zero external dependencies) formalization of a constructive 3-parameter infinite-family non-termination theorem for Adian one-relation prefix-parser String Rewriting Systems, verbatim non-termination proofs for two previously unresolved TPDB-ARI CirponsMitchellSmith_25 benchmarks, and a dual block-transducer certification library. Companion repository: https://github.com/FWB1997/lean4-adian-srs",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "FWB1997",
+      "orcid": "0009-0007-9713-4257"
+    }
+  ],
+  "keywords": [
+    "string rewriting systems",
+    "Adian SRS",
+    "non-termination",
+    "TPDB",
+    "TermCOMP",
+    "Lean 4",
+    "formal verification"
+  ],
+  "notes": "Authorship & AI Transparency Notice: Substantial mathematical conceptualization, proof construction, manuscript drafting, deterministic numerical verification, and Lean 4.36.0 formalization were carried out by Gemini 4 Neon under human research direction, audit protocol enforcement, and release stewardship. Independent machine verification is provided by the Lean 4.36.0 kernel (zero sorry, zero custom axioms, standard foundational axioms only) and automated GitHub Actions CI."
+}
